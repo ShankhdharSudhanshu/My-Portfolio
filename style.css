@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@300&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar{
+    background-color: rgb(181, 179, 179);
+    width: 434px;
+    font-family: 'Fira sans','sans-serif';
+    height: 100vh;
+    background-image: linear-gradient(to bottom right, rgb(0, 0, 0), rgb(0, 0, 0));
+}
+
+.sidebar nav{
+    padding: 40px;
+}
+
+.sidebar nav li{
+    list-style: none;
+    font-size: 20px;
+    padding: 33px 0;
+}
+
+.sidebar nav li a{
+    text-decoration:none;
+    color: rgb(219, 219, 219);
+}
+
+
+.main{
+    /* background-color: yellow; */
+    width: 90vw;
+    /*background-image: linear-gradient(to bottom right, rgb(246, 248, 245), rgb(13, 13, 9)); */
+    background-color: hsl(0, 0%, 90%);
+    transition: background-color 300ms;
+}
+
+.container{
+    display: flex;
+}
+
+.Infocontainer{
+    /* background-color: brown; */
+    width: 80vw;
+    height:48vh ;
+    margin: 144px auto;
+    display:flex ;
+    justify-content: space-around;
+    
+}
+.home{
+    height: 78vh;
+    width: 25vw;
+    margin-bottom: 200px;
+    /* background-color: aqua; */
+    /* background-image: linear-gradient(to bottom right , rgb(76, 225, 118) , rgb(6, 53, 141)); */
+}
+
+.home img{
+   margin-top: -75px;
+   margin-right: -200px;
+   border-radius: 3%;
+}
+
+.devInfo{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    font-family: 'Source Code Pro', monospace;
+    margin-left: 3%;
+    
+}
+
+.name{  
+    font-size: 52px; 
+    font-weight: bold;
+    font-family: 'Fira sans','sans-serif';
+}
+
+.buttons{
+    margin-top: 32px;
+}
+.buttons button{
+    padding:9px 14px ;
+    border-radius: 25px;
+    color: white;
+    background-color: dodgerblue;
+    font-size: 17px;
+    margin: 0 3px;
+    cursor: pointer;
+}
+
+.btn-sm{ 
+    width: 100px; 
+}
+
+.buttons button:hover{
+    background-color: rgb(235, 242, 236);
+    color: black;
+}
+
+.about{
+    font-size: 40px;
+}
+
+.hello{
+    font-size: 68px;
+    
+}
+.moreabout{
+    font-weight: bold;
+    margin-top: 22px;
+    font-family: 'Fira sans','sans-serif'; 
+}
+
+.contactform {
+    padding: 0 35px;
+    padding-top: 110px;
+    font-family: 'Fira sans','sans-serif';
+    border: 1px solid black;
+    width: 700px;
+   margin: 70px 290px;
+   border-radius: 60px;
+   /* background-image: url(g.jpg);*/
+   background-image: linear-gradient(to bottom right, rgb(47, 65, 71), rgb(130, 113, 130));
+   color: aliceblue;
+}
+
+.contactform h1 {
+    font-family: 'Source Code Pro', monospace;
+   padding: 10px 0;
+    font-weight: bold;
+    font-size: 50px;
+}
+
+
+.contactform form div{
+    padding: 10px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.contactform form div input{
+  width: 26vw;
+  border-radius: 10px;
+  margin: 6px 0;
+  padding: 3px;
+}
+
+
+#emailHelp{
+    font-size: 11px;
+    color: rgb(12, 12, 128);
+    margin: 0 5px;
+    padding: 3px 0 0 0;
+    color: aliceblue;
+}
+
+#form-check {
+    flex-direction: row;
+}
+#form-check input{
+    width: 24px;
+    margin: 3px 0;
+}
+
+.blogItem{
+    margin: 12px;
+}
+
+.footer .btn.btn-social {
+    margin-right: 5px;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--light);
+    font-weight: normal;
+    border: 1px solid #FFFFFF;
+    border-radius: 35px;
+    transition: .3s;
+}
+
+.footer .btn.btn-social:hover {
+    color: var(--primary);
+}
+
+.footer .btn.btn-link {
+    display: block;
+    margin-bottom: 5px;
+    padding: 0;
+    text-align: left;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: normal;
+    text-transform: capitalize;
+    transition: .3s;
+}
+
+.footer .btn.btn-link::before {
+    position: relative;
+    content: "\f105";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+.footer .btn.btn-link:hover {
+    letter-spacing: 1px;
+    box-shadow: none;
+}
+
+.footer .copyright {
+    padding: 25px 0;
+    font-size: 15px;
+    border-top: 1px solid rgba(256, 256, 256, .1);
+}
+
+.footer .copyright a {
+    color: var(--light);
+}
+
+.footer .footer-menu a {
+    margin-right: 15px;
+    padding-right: 15px;
+    border-right: 1px solid rgba(255, 255, 255, .1);
+}
+
+.footer .footer-menu a:last-child {
+    margin-right: 0;
+    padding-right: 0;
+    border-right: none;
+}
+
